@@ -1,0 +1,1478 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Dentcys - Dental Clinic Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Form",
+            "screenshot": "screenshots\/contact-form.jpg",
+            "source": "templates\/contact-form.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/contact-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Appointment Form",
+            "screenshot": "screenshots\/appointment-form.jpg",
+            "source": "templates\/appointment-form.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/appointment-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Newsletter Form",
+            "screenshot": "screenshots\/newsletter-form.jpg",
+            "source": "templates\/newsletter-form.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/newsletter-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Appointment Landing Form",
+            "screenshot": "screenshots\/appointment-landing-form.jpg",
+            "source": "templates\/appointment-landing-form.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/appointment-landing-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.jpg",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Facilities",
+            "screenshot": "screenshots\/facilities.jpg",
+            "source": "templates\/facilities.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/facilities\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQ",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Blog",
+            "screenshot": "screenshots\/single-blog.jpg",
+            "source": "templates\/single-blog.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/single-blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Appointment",
+            "screenshot": "screenshots\/appointment.jpg",
+            "source": "templates\/appointment.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/appointment\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/elementor.altdesain.com\/dentcys\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.26.3",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Ultimate Addons for Elementor Lite",
+            "version": "2.0.6",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force"
+        },
+        {
+            "name": "Icon Element",
+            "version": "2.0.6",
+            "file": "icon-element\/iconelement.php",
+            "author": "Webangon"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.9.2",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "The Plus Addons for Elementor",
+            "version": "6.1.3",
+            "file": "the-plus-addons-for-elementor-page-builder\/theplus_elementor_addon.php",
+            "author": "POSIMYTH"
+        }
+    ],
+    "images": [
+        {
+            "filename": "logo-light.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/logo-light.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 3254,
+            "dimensions": [
+                142,
+                44
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "BG-FOOTER.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/BG-FOOTER-800x373.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 143788,
+            "dimensions": [
+                1477,
+                689
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "cert1.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/cert1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 8356,
+            "dimensions": [
+                121,
+                64
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "cert2.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/cert2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 9969,
+            "dimensions": [
+                121,
+                64
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "cert3.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/cert3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 11029,
+            "dimensions": [
+                121,
+                64
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON1.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON1.png",
+            "templates": [
+                {
+                    "source": "templates\/appointment-landing-form.json",
+                    "name": "Appointment Landing Form"
+                }
+            ],
+            "filesize": 1578,
+            "dimensions": [
+                38,
+                38
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON2.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON2.png",
+            "templates": [
+                {
+                    "source": "templates\/appointment-landing-form.json",
+                    "name": "Appointment Landing Form"
+                }
+            ],
+            "filesize": 1023,
+            "dimensions": [
+                38,
+                38
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON3.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON3.png",
+            "templates": [
+                {
+                    "source": "templates\/appointment-landing-form.json",
+                    "name": "Appointment Landing Form"
+                }
+            ],
+            "filesize": 1172,
+            "dimensions": [
+                38,
+                38
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "BG1.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/BG1-800x373.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/facilities.json",
+                    "name": "Facilities"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 135738,
+            "dimensions": [
+                1477,
+                689
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "IMG1.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/IMG1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 40231,
+            "dimensions": [
+                404,
+                689
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AWARD1.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AWARD1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 9146,
+            "dimensions": [
+                214,
+                64
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AWARD2.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AWARD2.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 7522,
+            "dimensions": [
+                225,
+                64
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AVATAR1.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AVATAR1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 8308,
+            "dimensions": [
+                99,
+                42
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "dentist-with-toothbrush-on-denture-2023-11-27-05-11-00-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/dentist-with-toothbrush-on-denture-2023-11-27-05-11-00-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 26807,
+            "dimensions": [
+                255,
+                337
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/dentist-with-toothbrush-on-denture-RXSGR8F"
+        },
+        {
+            "filename": "dentist-with-denture-2023-11-27-05-21-16-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/dentist-with-denture-2023-11-27-05-21-16-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 47142,
+            "dimensions": [
+                255,
+                337
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/dentist-with-denture-PRGDNHC"
+        },
+        {
+            "filename": "dentist-hold-denture-2023-11-27-04-59-44-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/dentist-hold-denture-2023-11-27-04-59-44-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 23783,
+            "dimensions": [
+                255,
+                337
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/dentist-hold-denture-KEG76FW"
+        },
+        {
+            "filename": "dentist-show-with-denture-and-toothbrush-2023-11-27-05-33-18-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/dentist-show-with-denture-and-toothbrush-2023-11-27-05-33-18-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 28061,
+            "dimensions": [
+                255,
+                337
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/dentist-show-with-denture-and-toothbrush-KU7ALKH"
+        },
+        {
+            "filename": "IMG2.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/IMG2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/facilities.json",
+                    "name": "Facilities"
+                }
+            ],
+            "filesize": 38393,
+            "dimensions": [
+                502,
+                544
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AVATAR2.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AVATAR2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/facilities.json",
+                    "name": "Facilities"
+                }
+            ],
+            "filesize": 4015,
+            "dimensions": [
+                39,
+                39
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "BG2.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/BG2.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 24207,
+            "dimensions": [
+                359,
+                432
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON4.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON4.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 2492,
+            "dimensions": [
+                65,
+                65
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "BG4.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/BG4.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 28191,
+            "dimensions": [
+                358,
+                432
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON6.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON6.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 2435,
+            "dimensions": [
+                65,
+                65
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "BG3.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/BG3.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 30975,
+            "dimensions": [
+                359,
+                432
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON5.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON5.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 3140,
+            "dimensions": [
+                65,
+                65
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "BG5.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/BG5-800x382.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 109437,
+            "dimensions": [
+                1140,
+                544
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "IMG4.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/IMG4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 26573,
+            "dimensions": [
+                418,
+                544
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AVATAR3.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AVATAR3.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 3214,
+            "dimensions": [
+                39,
+                39
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AVATAR4.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AVATAR4.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 3691,
+            "dimensions": [
+                39,
+                39
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AVATAR5.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AVATAR5.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 3465,
+            "dimensions": [
+                39,
+                39
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AVATAR6.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AVATAR6.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2829,
+            "dimensions": [
+                39,
+                39
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AVATAR7.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AVATAR7.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2873,
+            "dimensions": [
+                39,
+                39
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AVATAR8.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AVATAR8.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2902,
+            "dimensions": [
+                39,
+                39
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AVATAR9.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AVATAR9.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 3909,
+            "dimensions": [
+                39,
+                39
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AVATAR10.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AVATAR10.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 3228,
+            "dimensions": [
+                39,
+                39
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "BG7.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/BG7-800x156.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/facilities.json",
+                    "name": "Facilities"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                }
+            ],
+            "filesize": 4232,
+            "dimensions": [
+                1141,
+                223
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "AVATAR11.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AVATAR11.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 17087,
+            "dimensions": [
+                98,
+                98
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "IMG5.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/IMG5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 31918,
+            "dimensions": [
+                450,
+                564
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON6-1.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON6-1.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2473,
+            "dimensions": [
+                65,
+                65
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON7.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON7.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2379,
+            "dimensions": [
+                65,
+                65
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON8.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON8.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2757,
+            "dimensions": [
+                65,
+                65
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON9.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON9.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2659,
+            "dimensions": [
+                65,
+                65
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON10.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON10.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2766,
+            "dimensions": [
+                65,
+                65
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON11.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON11.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2651,
+            "dimensions": [
+                65,
+                65
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "dentist-with-jaw-2023-11-27-05-29-49-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/dentist-with-jaw-2023-11-27-05-29-49-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 27928,
+            "dimensions": [
+                255,
+                337
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/dentist-with-jaw-G5F9VE2"
+        },
+        {
+            "filename": "dentist-with-denture-2023-11-27-04-56-39-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/dentist-with-denture-2023-11-27-04-56-39-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 27244,
+            "dimensions": [
+                255,
+                337
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/dentist-with-denture-5YGDBL9"
+        },
+        {
+            "filename": "asian-dentist-2023-11-27-05-01-07-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/asian-dentist-2023-11-27-05-01-07-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 27446,
+            "dimensions": [
+                255,
+                337
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/asian-dentist-PRZFS6F"
+        },
+        {
+            "filename": "female-dentist-2023-11-27-04-56-58-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/female-dentist-2023-11-27-04-56-58-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 27343,
+            "dimensions": [
+                255,
+                337
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/female-dentist-XYPRJNN"
+        },
+        {
+            "filename": "teenager-is-hiding-peeking-out-of-the-wall-as-dent-2024-10-18-08-20-26-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/teenager-is-hiding-peeking-out-of-the-wall-as-dent-2024-10-18-08-20-26-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/facilities.json",
+                    "name": "Facilities"
+                }
+            ],
+            "filesize": 95073,
+            "dimensions": [
+                1140,
+                759
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/teenager-is-hiding-peeking-out-of-the-wall-as-dent-WL7GYYQ"
+        },
+        {
+            "filename": "portrait-of-a-beautiful-woman-doing-a-3d-scan-of-t-2024-11-26-10-43-54-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/portrait-of-a-beautiful-woman-doing-a-3d-scan-of-t-2024-11-26-10-43-54-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/facilities.json",
+                    "name": "Facilities"
+                }
+            ],
+            "filesize": 59517,
+            "dimensions": [
+                1140,
+                759
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-a-beautiful-woman-doing-a-3d-scan-of-t-ZWS3Q55"
+        },
+        {
+            "filename": "elderly-lady-lies-in-a-modern-dental-chair-2024-11-12-16-56-49-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/elderly-lady-lies-in-a-modern-dental-chair-2024-11-12-16-56-49-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/facilities.json",
+                    "name": "Facilities"
+                }
+            ],
+            "filesize": 78996,
+            "dimensions": [
+                1140,
+                759
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/elderly-lady-lies-in-a-modern-dental-chair-CZCYVES"
+        },
+        {
+            "filename": "empty-waiting-room-of-a-ophthalmology-clinic-2024-12-09-04-02-08-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/empty-waiting-room-of-a-ophthalmology-clinic-2024-12-09-04-02-08-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/facilities.json",
+                    "name": "Facilities"
+                }
+            ],
+            "filesize": 125309,
+            "dimensions": [
+                1140,
+                759
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/empty-waiting-room-of-a-ophthalmology-clinic-Y86G9WP"
+        },
+        {
+            "filename": "dining-area-with-metal-furniture-2023-11-27-04-59-23-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/dining-area-with-metal-furniture-2023-11-27-04-59-23-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/facilities.json",
+                    "name": "Facilities"
+                }
+            ],
+            "filesize": 113782,
+            "dimensions": [
+                1140,
+                759
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/dining-area-with-metal-furniture-2N3TFXE"
+        },
+        {
+            "filename": "public-toilet-restroom-in-restaurant-or-shopping-2024-10-18-09-32-18-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/public-toilet-restroom-in-restaurant-or-shopping-2024-10-18-09-32-18-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/facilities.json",
+                    "name": "Facilities"
+                }
+            ],
+            "filesize": 105125,
+            "dimensions": [
+                1140,
+                759
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/public-toilet-restroom-in-restaurant-or-shopping-m-3PB7AJL"
+        },
+        {
+            "filename": "AVATAR12.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/AVATAR12.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                }
+            ],
+            "filesize": 5448,
+            "dimensions": [
+                50,
+                50
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "female-dentist-examine-tooth-to-caucasian-girl-at-2024-05-16-17-52-49-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/female-dentist-examine-tooth-to-caucasian-girl-at-2024-05-16-17-52-49-utc-800x403.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                }
+            ],
+            "filesize": 72000,
+            "dimensions": [
+                878,
+                442
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/female-dentist-examine-tooth-to-caucasian-girl-at--YUK9G7C"
+        },
+        {
+            "filename": "male-black-dentist-doctor-demonstrating-female-pat-2023-11-27-04-58-15-utc.jpg",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/male-black-dentist-doctor-demonstrating-female-pat-2023-11-27-04-58-15-utc-800x403.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                }
+            ],
+            "filesize": 57285,
+            "dimensions": [
+                878,
+                442
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/male-black-dentist-doctor-demonstrating-female-pat-WTH2BEY"
+        },
+        {
+            "filename": "ICON12.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON12.png",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 1328,
+            "dimensions": [
+                38,
+                38
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "ICON13.png",
+            "thumbnail_url": "https:\/\/elementor.altdesain.com\/dentcys\/wp-content\/uploads\/2025\/01\/ICON13.png",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 1564,
+            "dimensions": [
+                38,
+                38
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        }
+    ]
+}
